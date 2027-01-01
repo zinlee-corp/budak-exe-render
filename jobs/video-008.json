@@ -1,0 +1,261 @@
+{
+  "judul": "Website Buatan AI Lu Cakep, Tapi Bolong",
+  "hook": "WEB AI LU BOLONG?",
+  "gaya": "diorama",
+  "watermark": "@JisooExe",
+  "musik": true,
+  "tahap": [
+    {
+      "nama": "DATABASE",
+      "aksen": "merah"
+    },
+    {
+      "nama": "ADMIN",
+      "aksen": "oranye"
+    },
+    {
+      "nama": "HARGA",
+      "aksen": "kuning"
+    },
+    {
+      "nama": "LOGIN",
+      "aksen": "ungu"
+    },
+    {
+      "nama": "AUDIT",
+      "aksen": "hijau"
+    }
+  ],
+  "adegan": [
+    {
+      "narasi": "Website lu jadi dalam 10 menit. Dibobolnya bisa lebih cepet.",
+      "caption": "Website lu jadi dalam 10 menit. Dibobolnya bisa lebih cepet.",
+      "audio": "assets/video-008/adegan-01.mp3.b64",
+      "tahap": 0,
+      "label": "JADI 10 MENIT",
+      "visual": {
+        "judul": "webcontoh.id",
+        "baris": [
+          "jadi: 10 menit",
+          "dibobol: lebih cepet?",
+          "data contoh"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "WEBSITE"
+        },
+        {
+          "tipe": "kubus",
+          "label": "10 MENIT"
+        },
+        {
+          "tipe": "panel",
+          "label": "BOLONG?"
+        }
+      ]
+    },
+    {
+      "narasi": "Masalahnya, kalau lu cuma minta ‘bikin jalan’, keamanan bisa kelewat. Dan lu nggak sadar, soalnya semua keliatan normal.",
+      "caption": "Masalahnya, kalau lu cuma minta ‘bikin jalan’, keamanan bisa kelewat. Dan lu nggak sadar, soalnya semua keliatan normal.",
+      "audio": "assets/video-008/adegan-02.mp3.b64",
+      "tahap": 0,
+      "label": "BIKIN JALAN",
+      "visual": {
+        "judul": "prompt",
+        "baris": [
+          "\"bikin jalan\"",
+          "keamanan kelewat",
+          "keliatan normal"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "terminal",
+          "label": "PROMPT"
+        },
+        {
+          "tipe": "panel",
+          "label": "NORMAL?"
+        },
+        {
+          "tipe": "kubus",
+          "label": "AI"
+        }
+      ]
+    },
+    {
+      "narasi": "Satu, database kebuka. Aturan akses belum dipasang, orang luar bisa baca data user.",
+      "caption": "Satu, database kebuka. Aturan akses belum dipasang, orang luar bisa baca data user.",
+      "audio": "assets/video-008/adegan-03.mp3.b64",
+      "tahap": 0,
+      "label": "1 DATABASE",
+      "visual": {
+        "judul": "database contoh",
+        "baris": [
+          "aturan akses: belum ada",
+          "orang luar bisa baca",
+          "data user contoh"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "server",
+          "label": "DATABASE"
+        },
+        {
+          "tipe": "folder",
+          "label": "DATA USER"
+        },
+        {
+          "tipe": "panel",
+          "label": "KEBUKA"
+        }
+      ]
+    },
+    {
+      "narasi": "Dua, halaman admin cuma disembunyiin tombolnya. Alamatnya tetep bisa dibuka kalau server nggak ngecek.",
+      "caption": "Dua, halaman admin cuma disembunyiin tombolnya. Alamatnya tetep bisa dibuka kalau server nggak ngecek.",
+      "audio": "assets/video-008/adegan-04.mp3.b64",
+      "tahap": 1,
+      "label": "2 ADMIN",
+      "visual": {
+        "judul": "halaman admin",
+        "baris": [
+          "tombol: disembunyiin",
+          "alamat: tetap bisa dibuka",
+          "server harus ngecek"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "/admin"
+        },
+        {
+          "tipe": "kubus",
+          "label": "TOMBOL HILANG"
+        },
+        {
+          "tipe": "server",
+          "label": "CEK SERVER"
+        }
+      ]
+    },
+    {
+      "narasi": "Tiga, pengecekan cuma di tampilan. Harga atau data dari browser bisa diubah, jadi server wajib cek ulang.",
+      "caption": "Tiga, pengecekan cuma di tampilan. Harga atau data dari browser bisa diubah, jadi server wajib cek ulang.",
+      "audio": "assets/video-008/adegan-05.mp3.b64",
+      "tahap": 2,
+      "label": "3 HARGA",
+      "visual": {
+        "judul": "keranjang contoh",
+        "baris": [
+          "Rp150.000 -> Rp1",
+          "diubah dari browser",
+          "server wajib cek ulang"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "Rp1?!"
+        },
+        {
+          "tipe": "hp",
+          "label": "BROWSER"
+        },
+        {
+          "tipe": "server",
+          "label": "CEK ULANG"
+        }
+      ]
+    },
+    {
+      "narasi": "Empat, login nggak dibatasi. Password bisa dicoba terus-terusan tanpa direm.",
+      "caption": "Empat, login nggak dibatasi. Password bisa dicoba terus-terusan tanpa direm.",
+      "audio": "assets/video-008/adegan-06.mp3.b64",
+      "tahap": 3,
+      "label": "4 LOGIN",
+      "visual": {
+        "judul": "login",
+        "baris": [
+          "percobaan: terus-terusan",
+          "tanpa rem",
+          "password dicoba lagi"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "LOGIN"
+        },
+        {
+          "tipe": "kubus",
+          "label": "PASSWORD"
+        },
+        {
+          "tipe": "panel",
+          "label": "TANPA REM"
+        }
+      ]
+    },
+    {
+      "narasi": "Bukan berarti AI jelek. AI itu gas, skill lu remnya. Minta AI audit keamanan, tapi lu juga harus ngerti buat ngecek jawabannya.",
+      "caption": "Bukan berarti AI jelek. AI itu gas, skill lu remnya. Minta AI audit keamanan, tapi lu juga harus ngerti buat ngecek jawabannya.",
+      "audio": "assets/video-008/adegan-07.mp3.b64",
+      "tahap": 4,
+      "label": "GAS DAN REM",
+      "visual": {
+        "judul": "gas + rem",
+        "baris": [
+          "AI: gas",
+          "skill lu: rem",
+          "audit keamanan",
+          "cek jawabannya"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kubus",
+          "label": "AI = GAS"
+        },
+        {
+          "tipe": "panel",
+          "label": "SKILL = REM"
+        },
+        {
+          "tipe": "daftar",
+          "label": "AUDIT"
+        }
+      ]
+    },
+    {
+      "narasi": "Web lu udah dicek yang mana aja? Komen angkanya.",
+      "caption": "Web lu udah dicek yang mana aja? Komen angkanya.",
+      "audio": "assets/video-008/adegan-08.mp3.b64",
+      "tahap": 4,
+      "label": "CTA",
+      "visual": {
+        "judul": "komen angka",
+        "baris": [
+          "1 database",
+          "2 admin",
+          "3 harga",
+          "4 login"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "1-2-3-4"
+        },
+        {
+          "tipe": "kubus",
+          "label": "KOMEN"
+        }
+      ]
+    }
+  ]
+}

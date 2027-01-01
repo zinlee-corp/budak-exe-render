@@ -1,0 +1,296 @@
+{
+  "judul": "Gratis di GitHub, Belum Tentu Boleh Lu Sikat",
+  "hook": "GRATIS = BEBAS?",
+  "gaya": "diorama",
+  "watermark": "@JisooExe",
+  "musik": true,
+  "tahap": [
+    {
+      "nama": "GRATIS",
+      "aksen": "hijau"
+    },
+    {
+      "nama": "ETIKA",
+      "aksen": "kuning"
+    },
+    {
+      "nama": "OPEN SOURCE",
+      "aksen": "biru"
+    },
+    {
+      "nama": "LISENSI",
+      "aksen": "ungu"
+    },
+    {
+      "nama": "ENDING",
+      "aksen": "pink"
+    }
+  ],
+  "adegan": [
+    {
+      "narasi": "Udin nemu aplikasi kasir di GitHub. Gratis. Di kepalanya cuma satu: ganti logo, jual.",
+      "caption": "Udin nemu aplikasi kasir di GitHub. Gratis. Di kepalanya cuma satu: ganti logo, jual.",
+      "audio": "assets/video-009/adegan-01.mp3.b64",
+      "tahap": 0,
+      "label": "UDIN NEMU REPO",
+      "visual": {
+        "judul": "kasir-contoh",
+        "baris": [
+          "repo contoh / karangan",
+          "gratis",
+          "ganti logo, jual?"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "folder",
+          "label": "kasir-contoh"
+        },
+        {
+          "tipe": "panel",
+          "label": "GRATIS"
+        },
+        {
+          "tipe": "kubus",
+          "label": "UDIN"
+        }
+      ]
+    },
+    {
+      "narasi": "Rezeki anak soleh.",
+      "caption": "Udin: Rezeki anak soleh.",
+      "audio": "assets/video-009/adegan-02.mp3.b64",
+      "tahap": 0,
+      "label": "UDIN",
+      "visual": {
+        "judul": "udin",
+        "baris": [
+          "rezeki anak soleh"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kubus",
+          "label": "UDIN"
+        },
+        {
+          "tipe": "panel",
+          "label": "JUAL?"
+        }
+      ]
+    },
+    {
+      "narasi": "Bentar, Din. Di dunia IT, bisa bukan berarti boleh. Cek dulu izinnya, jangan ngerugiin orang, jangan ngaku-ngaku karya orang.",
+      "caption": "Bentar, Din. Di dunia IT, bisa bukan berarti boleh. Cek dulu izinnya, jangan ngerugiin orang, jangan ngaku-ngaku karya orang.",
+      "audio": "assets/video-009/adegan-03.mp3.b64",
+      "tahap": 1,
+      "label": "ETIKA",
+      "visual": {
+        "judul": "etika IT",
+        "baris": [
+          "bisa != boleh",
+          "cek dulu izinnya",
+          "jangan ngaku karya orang"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "ETIKA"
+        },
+        {
+          "tipe": "kubus",
+          "label": "REM DULU"
+        },
+        {
+          "tipe": "daftar",
+          "label": "CEK IZIN"
+        }
+      ]
+    },
+    {
+      "narasi": "Open source itu kodenya dibuka, boleh dipake, diubah, disebarin. Tapi ada syaratnya, namanya lisensi. Kalau nggak ada lisensi sama sekali, jangan anggap bebas.",
+      "caption": "Open source itu kodenya dibuka, boleh dipake, diubah, disebarin. Tapi ada syaratnya, namanya lisensi. Kalau nggak ada lisensi sama sekali, jangan anggap bebas.",
+      "audio": "assets/video-009/adegan-04.mp3.b64",
+      "tahap": 2,
+      "label": "OPEN SOURCE",
+      "visual": {
+        "judul": "open source",
+        "baris": [
+          "kode dibuka",
+          "boleh dipakai + diubah",
+          "ada syarat: lisensi",
+          "tanpa lisensi != bebas"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "folder",
+          "label": "SOURCE CODE"
+        },
+        {
+          "tipe": "panel",
+          "label": "LISENSI"
+        },
+        {
+          "tipe": "kubus",
+          "label": "SYARAT"
+        }
+      ]
+    },
+    {
+      "narasi": "Paling santai. Mau dijual boleh, asal nama pembuat dan teks lisensinya tetep ada.",
+      "caption": "Paling santai. Mau dijual boleh, asal nama pembuat dan teks lisensinya tetep ada.",
+      "audio": "assets/video-009/adegan-05.mp3.b64",
+      "tahap": 3,
+      "label": "MIT",
+      "visual": {
+        "judul": "kartu MIT",
+        "baris": [
+          "paling santai",
+          "dijual: boleh",
+          "nama pembuat tetap ada"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kartu",
+          "label": "MIT"
+        },
+        {
+          "tipe": "panel",
+          "label": "SANTAI"
+        }
+      ]
+    },
+    {
+      "narasi": "Mirip MIT, plus ada izin paten. File yang lu ubah harus dikasih keterangan.",
+      "caption": "Mirip MIT, plus ada izin paten. File yang lu ubah harus dikasih keterangan.",
+      "audio": "assets/video-009/adegan-06.mp3.b64",
+      "tahap": 3,
+      "label": "APACHE 2.0",
+      "visual": {
+        "judul": "kartu Apache 2.0",
+        "baris": [
+          "mirip MIT",
+          "plus izin paten",
+          "file diubah: kasih keterangan"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kartu",
+          "label": "APACHE 2.0"
+        },
+        {
+          "tipe": "panel",
+          "label": "PATEN"
+        }
+      ]
+    },
+    {
+      "narasi": "Boleh dijual. Tapi kalau turunannya lu sebarin, kodenya wajib dibuka juga.",
+      "caption": "Boleh dijual. Tapi kalau turunannya lu sebarin, kodenya wajib dibuka juga.",
+      "audio": "assets/video-009/adegan-07.mp3.b64",
+      "tahap": 3,
+      "label": "GPL 3.0",
+      "visual": {
+        "judul": "kartu GPL 3.0",
+        "baris": [
+          "dijual: boleh",
+          "turunan disebar:",
+          "kode wajib dibuka"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kartu",
+          "label": "GPL 3.0"
+        },
+        {
+          "tipe": "folder",
+          "label": "KODE DIBUKA"
+        }
+      ]
+    },
+    {
+      "narasi": "Versi ubahan lu dipake orang lewat internet? Kodenya juga harus bisa mereka dapetin.",
+      "caption": "Versi ubahan lu dipake orang lewat internet? Kodenya juga harus bisa mereka dapetin.",
+      "audio": "assets/video-009/adegan-08.mp3.b64",
+      "tahap": 3,
+      "label": "AGPL 3.0",
+      "visual": {
+        "judul": "kartu AGPL 3.0",
+        "baris": [
+          "dipakai lewat internet",
+          "kode harus bisa",
+          "mereka dapetin"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kartu",
+          "label": "AGPL 3.0"
+        },
+        {
+          "tipe": "panel",
+          "label": "INTERNET"
+        }
+      ]
+    },
+    {
+      "narasi": "Jadi harus gue buka semua?",
+      "caption": "Udin: Jadi harus gue buka semua?",
+      "audio": "assets/video-009/adegan-09.mp3.b64",
+      "tahap": 4,
+      "label": "UDIN",
+      "visual": {
+        "judul": "LICENSE",
+        "baris": [
+          "isi: GPL 3.0",
+          "source code rahasia?"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "folder",
+          "label": "LICENSE"
+        },
+        {
+          "tipe": "kubus",
+          "label": "UDIN"
+        }
+      ]
+    },
+    {
+      "narasi": "Kalau lu jual dan sebarin, iya. Baca lisensinya dulu, baru jualan.",
+      "caption": "Kalau lu jual dan sebarin, iya. Baca lisensinya dulu, baru jualan.",
+      "audio": "assets/video-009/adegan-10.mp3.b64",
+      "tahap": 4,
+      "label": "BACA LISENSI",
+      "visual": {
+        "judul": "ending",
+        "baris": [
+          "baca lisensinya dulu",
+          "baru jualan",
+          "pernah cek LICENSE? jujur",
+          "penjelasan ringkas"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "BACA DULU"
+        },
+        {
+          "tipe": "folder",
+          "label": "LICENSE"
+        },
+        {
+          "tipe": "kubus",
+          "label": "JUALAN"
+        }
+      ]
+    }
+  ]
+}

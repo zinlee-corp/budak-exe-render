@@ -1,0 +1,198 @@
+{
+  "judul": "Ngoding Pake AI, Kunci Rumah Lu Kebuka",
+  "hook": "APLIKASI LU BOLONG?",
+  "gaya": "diorama",
+  "watermark": "@JisooExe",
+  "musik": true,
+  "tahap": [
+    {
+      "nama": "API KEY",
+      "aksen": "merah"
+    },
+    {
+      "nama": "INPUT",
+      "aksen": "kuning"
+    },
+    {
+      "nama": "DATA ORANG",
+      "aksen": "oranye"
+    },
+    {
+      "nama": "SOLUSI",
+      "aksen": "hijau"
+    }
+  ],
+  "adegan": [
+    {
+      "narasi": "Aplikasi lu jalan? Bagus. Aman? Nanti dulu.",
+      "caption": "Aplikasi lu jalan? Bagus. Aman? Nanti dulu.",
+      "audio": "assets/video-005/adegan-01.mp3.b64",
+      "tahap": 0,
+      "label": "JALAN != AMAN",
+      "visual": {
+        "judul": "aplikasi contoh",
+        "baris": [
+          "status: JALAN ✓",
+          "aman? nanti dulu"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "JALAN ✓"
+        },
+        {
+          "tipe": "kubus",
+          "label": "AMAN?"
+        }
+      ]
+    },
+    {
+      "narasi": "Kesalahan klasik: API key ditaruh langsung di kode, terus di-upload ke GitHub publik. Bot bisa nemuin, dan lu yang bayar tagihannya.",
+      "caption": "Kesalahan klasik: API key ditaruh langsung di kode, terus di-upload ke GitHub publik. Bot bisa nemuin, dan lu yang bayar tagihannya.",
+      "audio": "assets/video-005/adegan-02.mp3.b64",
+      "tahap": 0,
+      "label": "API KEY DI KODE",
+      "visual": {
+        "judul": "app-contoh.py",
+        "baris": [
+          "API_KEY = \"CONTOH-1234\"",
+          "key contoh — bukan key asli",
+          "repo-contoh: PUBLIC",
+          "key bocor? cabut + buat baru"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "terminal",
+          "label": "API_KEY"
+        },
+        {
+          "tipe": "panel",
+          "label": "GITHUB PUBLIC"
+        },
+        {
+          "tipe": "kubus",
+          "label": "BOT"
+        },
+        {
+          "tipe": "panel",
+          "label": "TAGIHAN"
+        }
+      ]
+    },
+    {
+      "narasi": "Kedua, input user langsung dipercaya. Di database, ini bisa jadi SQL injection: isian form dibaca sebagai perintah.",
+      "caption": "Kedua, input user langsung dipercaya. Di database, ini bisa jadi SQL injection: isian form dibaca sebagai perintah.",
+      "audio": "assets/video-005/adegan-03.mp3.b64",
+      "tahap": 1,
+      "label": "SQL INJECTION",
+      "visual": {
+        "judul": "login contoh",
+        "baris": [
+          "' OR 1=1 --",
+          "database contoh",
+          "isian form = perintah?"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "FORM LOGIN"
+        },
+        {
+          "tipe": "server",
+          "label": "DATABASE"
+        },
+        {
+          "tipe": "kubus",
+          "label": "SQL"
+        }
+      ]
+    },
+    {
+      "narasi": "Ketiga, ganti angka di alamat, data orang lain kebuka. Login doang nggak cukup, server harus cek itu data siapa.",
+      "caption": "Ketiga, ganti angka di alamat, data orang lain kebuka. Login doang nggak cukup, server harus cek itu data siapa.",
+      "audio": "assets/video-005/adegan-04.mp3.b64",
+      "tahap": 2,
+      "label": "GANTI ANGKA ID",
+      "visual": {
+        "judul": "situs-contoh.id",
+        "baris": [
+          "/user/101 -> /user/102",
+          "data orang lain kebuka",
+          "server: cek pemilik data"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "panel",
+          "label": "ID 101->102"
+        },
+        {
+          "tipe": "folder",
+          "label": "DATA ORANG"
+        },
+        {
+          "tipe": "server",
+          "label": "CEK IZIN"
+        }
+      ]
+    },
+    {
+      "narasi": "Simpan rahasia di environment variable, pake parameterized query, cek izin di server. Kode dari AI tetep lu review.",
+      "caption": "Simpan rahasia di environment variable, pake parameterized query, cek izin di server. Kode dari AI tetep lu review.",
+      "audio": "assets/video-005/adegan-05.mp3.b64",
+      "tahap": 3,
+      "label": "CHECKLIST",
+      "visual": {
+        "judul": "checklist",
+        "baris": [
+          "environment variable",
+          "parameterized query",
+          "cek izin di server",
+          "review kode AI"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "daftar",
+          "label": "CEK 3 HAL"
+        },
+        {
+          "tipe": "panel",
+          "label": "ENV VAR"
+        },
+        {
+          "tipe": "panel",
+          "label": "REVIEW"
+        }
+      ]
+    },
+    {
+      "narasi": "Pernah nggak sengaja upload password ke GitHub? Ngaku di komen.",
+      "caption": "Pernah nggak sengaja upload password ke GitHub? Ngaku di komen.",
+      "audio": "assets/video-005/adegan-06.mp3.b64",
+      "tahap": 3,
+      "label": "CTA",
+      "visual": {
+        "judul": "komen",
+        "baris": [
+          "pernah upload password",
+          "ke GitHub?",
+          "ngaku di komen"
+        ]
+      },
+      "objek": [
+        {
+          "tipe": "kubus",
+          "label": "PASSWORD"
+        },
+        {
+          "tipe": "panel",
+          "label": "KOMEN"
+        }
+      ]
+    }
+  ]
+}

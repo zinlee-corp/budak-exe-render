@@ -1,0 +1,6 @@
+out/
+__pycache__/
+*.pyc
+.env
+*.mp4
+!assets/**/*.mp3
