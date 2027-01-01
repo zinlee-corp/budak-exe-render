@@ -27,3 +27,13 @@ Diterapkan untuk semua video narasi Budak Tolol.
 - Musik latar jauh di bawah narasi (-25 s.d. -30 dB relatif) atau ducking; dari YouTube Audio Library / pustaka bebas lisensi tercek. SFX hemat: whoosh saat kamera pindah, pop saat teks penting muncul, volume kecil.
 - Caption kata-per-kata: timestamp TTS > Whisper > manual per adegan. 3–5 kata/baris, kata aktif di-highlight, hindari ±15% terbawah layar.
 - QA audio: dengarkan awal-tengah-akhir, cek clipping, kata asing/angka salah baca, musik tidak menenggelamkan narasi.
+
+## Voice-nya: Zesty Confetti (aksen Amerika)
+- Nama persisnya **Zesty Confetti**: perempuan, aksen Amerika (US), nada tengah, tegas meyakinkan, tempo agak cepat. Ini suara bicara Lilith di Muse, dan sudah diset jadi suara default Budak Tolol pada 2027-01-01.
+- Tanpa ElevenLabs, tanpa kredit, tanpa API key — lewat skill spoken_audio bawaan Muse:
+  `/opt/hatch/bin/tts speak --voice default --language id --output workspace/narasi-adegan-01.mp3 --text-stdin` (teks naskah lewat stdin).
+- `--voice default` = suara bicara yang sudah diset Zesty Confetti. `--language id` untuk naskah Indonesia, `en` untuk Inggris.
+- Speed 100 normal (rentang 1–200); Shorts biasanya 100–110 biar energik, jangan sampai terdengar dikejar-kejar. Silvana memakai tempo 118.
+- Generate PER ADEGAN (1 file = 1 adegan), nama file unik, jangan timpa file lama. Adegan salah ucap cukup generate ulang adegan itu.
+- Karena aksen Amerika, Bahasa Indonesia-nya beraksen dan kadang tidak sempurna — dengarkan tiap adegan sebelum render, QA wajib.
+- Audio hasil generate jadi asset repo, lalu render di GitHub Actions.
