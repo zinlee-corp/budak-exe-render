@@ -1,0 +1,87 @@
+name: Render JisooExe
+
+on:
+  push:
+    paths:
+      - "jobs/**"
+      - "assets/**"
+      - "renderer/**"
+      - ".github/workflows/render.yml"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Nama job tanpa .json (kosongkan = semua jobs/*.json)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg, font DejaVu, Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet pillow
+
+      - name: Tentukan job yang dirender
+        id: jobs
+        env:
+          INPUT_JOB: ${{ inputs.job }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = "workflow_dispatch" ] && [ -n "$INPUT_JOB" ]; then
+            printf '%s\n' "jobs/${INPUT_JOB}.json" > /tmp/job-list.txt
+          elif [ "$EVENT" = "push" ]; then
+            changed=$(git diff --name-only HEAD^ HEAD -- 'jobs/*.json' || true)
+            if [ -z "$changed" ]; then
+              ls jobs/*.json > /tmp/job-list.txt
+            else
+              printf '%s\n' "$changed" > /tmp/job-list.txt
+            fi
+          else
+            ls jobs/*.json > /tmp/job-list.txt
+          fi
+          echo "Job yang dirender:"
+          cat /tmp/job-list.txt
+
+      - name: Render
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          while IFS= read -r job; do
+            [ -n "$job" ] || continue
+            echo "=== $job ==="
+            python3 renderer/render.py "$job"
+          done < /tmp/job-list.txt
+          ls -lh out/
+
+      - name: Verifikasi ffprobe 1080x1920
+        run: |
+          set -euo pipefail
+          for mp4 in out/*.mp4; do
+            read -r codec w h <<<"$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,codec_name -of csv=p=0 "$mp4" | tr ',' ' ')"
+            echo "$mp4: ${w}x${h} $codec"
+            [ "$w" = "1080" ] && [ "$h" = "1920" ] && [ "$codec" = "h264" ] || { echo "GAGAL: $mp4 bukan 1080x1920 h264"; exit 1; }
+          done
+
+      - name: Upload artifact MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: jisooexe-render-${{ github.sha }}
+          path: out/*.mp4
+          retention-days: 14
+          if-no-files-found: error
